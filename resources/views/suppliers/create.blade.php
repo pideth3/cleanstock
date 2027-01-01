@@ -1,0 +1,2 @@
+@extends('layouts.app') @section('title','Add supplier') @section('page-title','Suppliers')
+@section('content')<div class="page-heading"><div><div class="eyebrow">SUPPLY NETWORK</div><h1>Add supplier</h1></div></div><form class="panel-card form-panel" method="POST" action="{{ route('suppliers.store') }}">@csrf @include('suppliers._form')<div class="form-actions"><a href="{{ route('suppliers.index') }}" class="btn btn-light">Cancel</a><button class="btn btn-primary">Save supplier</button></div></form>@endsection

@@ -1,0 +1,2 @@
+@extends('layouts.app') @section('title','Add category') @section('page-title','Categories')
+@section('content')<div class="page-heading"><div><div class="eyebrow">PRODUCT ORGANIZATION</div><h1>Add category</h1></div></div><form class="panel-card form-panel" method="POST" action="{{ route('categories.store') }}">@csrf @include('categories._form')<div class="form-actions"><a href="{{ route('categories.index') }}" class="btn btn-light">Cancel</a><button class="btn btn-primary">Save category</button></div></form>@endsection
